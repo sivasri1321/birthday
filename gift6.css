@@ -1,0 +1,518 @@
+/* =====================================
+   GIFT 6 - MAGIC STORY BOOK CSS
+   Sky Blue + White Theme
+===================================== */
+
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    min-height:100vh;
+    background:
+
+    linear-gradient(
+        135deg,
+        #dff8ff,
+        #87cefa,
+        #ffffff
+    );
+
+    font-family:'Great Vibes',cursive;
+
+
+    overflow-x:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+
+/* MAGIC PARTICLES */
+
+#particles{
+
+    position:fixed;
+    width:100%;
+    height:100%;
+
+    background-image:
+    radial-gradient(circle,#ffffff 2px,transparent 3px);
+
+    background-size:80px 80px;
+
+    opacity:0.5;
+
+    animation:moveParticles 15s linear infinite;
+
+}
+
+
+@keyframes moveParticles{
+
+    from{
+        background-position:0 0;
+    }
+
+    to{
+        background-position:300px 600px;
+    }
+
+}
+
+
+/* MAIN CONTAINER */
+
+.container{
+
+    width:90%;
+    max-width:900px;
+
+    text-align:center;
+
+    padding:40px;
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+
+/* TITLE */
+
+
+.container h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:60px;
+
+    color:#0077b6;
+
+    text-shadow:
+
+    0 0 10px white,
+    0 0 20px #87cefa;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.container>p{
+
+    color:#145da0;
+
+    font-size:25px;
+
+    margin-bottom:30px;
+
+}
+
+
+/* BOOK AREA */
+
+
+.book{
+
+    width:520px;
+
+    height:420px;
+
+    margin:auto;
+
+    position:relative;
+
+    perspective:1500px;
+
+}
+
+
+
+/* PAGE DESIGN */
+
+
+.page{
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+
+    background:
+
+    linear-gradient(
+        145deg,
+        #ffffff,
+        #e8f9ff
+    );
+
+
+    border-radius:15px;
+
+
+    box-shadow:
+
+    0 20px 40px rgba(0,119,182,0.3);
+
+
+    padding:40px;
+
+
+    display:none;
+
+
+    animation:openPage 0.8s ease;
+
+}
+
+
+
+.page.active{
+
+    display:block;
+
+}
+
+
+
+@keyframes openPage{
+
+    from{
+
+        transform:rotateY(-90deg);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:rotateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+
+
+/* PAGE CONTENT */
+
+
+.content h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:45px;
+
+    color:#0096c7;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.content p{
+
+    color:#444;
+
+    font-size:30px;
+    font-family: 'Great Vibes',cursive;
+;
+
+    line-height:1.6;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* IMAGE STYLE */
+
+
+.content img{
+
+    width:230px;
+
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+
+    border:8px solid white;
+
+
+    box-shadow:
+
+    0 10px 25px rgba(0,150,199,0.4);
+
+
+    transition:0.5s;
+
+}
+
+
+
+.content img:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+
+/* COUNTDOWN */
+
+
+.countdown{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:25px;
+
+}
+
+
+
+.time{
+
+    width:75px;
+
+    height:75px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #00b4d8,
+        #caf0f8
+    );
+
+
+    border-radius:50%;
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+
+    box-shadow:
+
+    0 0 20px #90e0ef;
+
+
+}
+
+
+
+.time span{
+
+    font-size:22px;
+
+    font-weight:600;
+
+    color:white;
+
+}
+
+
+
+.time small{
+
+    color:#ffffff;
+
+}
+
+
+
+/* MESSAGE */
+
+
+#birthdayMessage{
+
+    margin-top:20px;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:35px;
+
+    color:#0077b6;
+
+}
+
+
+
+/* BUTTONS */
+
+
+.buttons{
+
+    margin-top:35px;
+
+}
+
+
+
+button{
+
+    padding:14px 35px;
+
+    margin:0 10px;
+
+
+    border:none;
+
+    border-radius:30px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #00b4d8,
+        #0077b6
+    );
+
+
+    color:white;
+
+
+    font-size:16px;
+
+    cursor:pointer;
+
+
+    box-shadow:
+
+    0 8px 20px rgba(0,119,182,0.4);
+
+
+    transition:0.4s;
+
+}
+
+
+
+button:hover{
+
+    transform:translateY(-5px);
+
+    background:#023e8a;
+
+}
+
+
+
+/* MUSIC ICON FEEL */
+
+audio{
+
+    display:none;
+
+}
+
+
+
+/* MOBILE RESPONSIVE */
+
+
+@media(max-width:600px){
+
+
+.container{
+
+    padding:20px;
+
+}
+
+
+.container h1{
+
+    font-size:42px;
+
+}
+
+
+
+.book{
+
+    width:330px;
+
+    height:450px;
+
+}
+
+
+
+.page{
+
+    padding:25px;
+
+}
+
+
+
+.content h2{
+
+    font-size:35px;
+
+}
+
+
+
+.content img{
+
+    width:180px;
+
+    height:150px;
+
+}
+
+
+
+.countdown{
+
+    gap:5px;
+
+}
+
+
+
+.time{
+
+    width:60px;
+
+    height:60px;
+
+}
+
+}

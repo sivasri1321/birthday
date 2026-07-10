@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy Birthday 💙</title>
+
+    <!-- Google Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="birthday.css">
+
+</head>
+
+<body>
+
+    <!-- ===============================
+         FLOATING HEARTS
+    ================================ -->
+
+    <div class="hearts">
+
+        <span>💙</span>
+        <span>🤍</span>
+        <span>💙</span>
+        <span>🤍</span>
+        <span>💙</span>
+        <span>🤍</span>
+        <span>💙</span>
+        <span>🤍</span>
+
+    </div>
+
+    <!-- ===============================
+            MOVING CLOUDS
+    ================================ -->
+
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+    <div class="cloud cloud3"></div>
+
+    <!-- ===============================
+          BIRTHDAY SECTION
+    ================================ -->
+
+    <section class="birthday-section">
+
+        <div class="birthday-card">
+
+            <h1>
+
+                Happy Birthday
+
+            </h1>
+
+            <h2>
+
+                My Dear 💙
+
+            </h2>
+
+            <p class="wish">
+
+                Close Your Eyes...
+
+                <br><br>
+
+                Make A Beautiful Wish ✨
+
+            </p>
+
+            <!-- ===============================
+                     CAKE
+            ================================ -->
+
+            <div class="cake-container">
+
+                <div class="cake">
+
+                    <div class="cake-top"></div>
+
+                    <div class="cake-middle"></div>
+
+                    <div class="cake-bottom"></div>
+
+                    <div class="candle">
+
+                        <div class="flame" id="flame"></div>
+
+                        <div class="smoke" id="smoke"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- ===============================
+                   BUTTONS
+            ================================ -->
+
+            <div class="buttons">
+
+                <button id="blowBtn">
+
+                    🕯 Blow The Candle
+
+                </button>
+
+                <button id="surpriseBtn">
+
+                    🎁 Open Your Surprise
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ===============================
+          BACKGROUND MUSIC
+    ================================ -->
+
+    <audio
+        id="birthdayMusic"
+        autoplay
+        loop>
+
+        <source
+            src="music/birthday.mp3"
+            type="audio/mp3">
+
+    </audio>
+
+    <!-- ===============================
+          JAVASCRIPT
+    ================================ -->
+
+    <script src="birthday.js"></script>
+
+</body>
+
+</html>

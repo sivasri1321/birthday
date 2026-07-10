@@ -1,0 +1,834 @@
+/*==================================================
+            GOOGLE FONTS
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap');
+
+/*==================================================
+                RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Great Vibes',cursive;
+
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+    background:linear-gradient(
+        180deg,
+        #04152d 0%,
+        #0b2d5f 40%,
+        #1e5fb8 100%
+    );
+
+    position:relative;
+
+}
+
+/*==================================================
+            MAIN SECTION
+==================================================*/
+
+.main{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:60px 20px;
+
+    position:relative;
+
+    z-index:5;
+
+}
+
+/*==================================================
+            TITLE
+==================================================*/
+
+.main h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:90px;
+
+    color:white;
+
+    text-shadow:
+
+    0 0 15px #7EC8FF,
+
+    0 0 35px white,
+
+    0 0 60px #42A5F5;
+
+    animation:titleGlow 2.5s infinite alternate;
+
+}
+
+.main h2{
+
+    margin-top:10px;
+
+    font-size:30px;
+
+    font-weight:500;
+
+    color:#d9f4ff;
+
+    letter-spacing:2px;
+
+}
+
+@keyframes titleGlow{
+
+    from{
+
+        text-shadow:
+        0 0 15px #7EC8FF,
+        0 0 35px white;
+
+    }
+
+    to{
+
+        text-shadow:
+        0 0 30px #7EC8FF,
+        0 0 60px white,
+        0 0 90px #42A5F5;
+
+    }
+
+}
+
+/*==================================================
+            PHOTO
+==================================================*/
+
+.photo{
+
+    margin-top:45px;
+
+    width:320px;
+
+    height:320px;
+
+    border-radius:50%;
+
+    padding:8px;
+
+    background:linear-gradient(
+        135deg,
+        white,
+        #7EC8FF,
+        #42A5F5
+    );
+
+    animation:photoFloat 4s ease-in-out infinite;
+
+    box-shadow:
+
+    0 0 25px #7EC8FF,
+
+    0 0 50px rgba(126,200,255,.5);
+
+}
+
+.photo img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:6px solid white;
+
+}
+
+@keyframes photoFloat{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+/*==================================================
+            LETTER
+==================================================*/
+
+.letter{
+
+    margin-top:50px;
+
+    width:800px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:30px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:
+
+    0 20px 45px rgba(0,0,0,.25);
+
+}
+
+.letter h3{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:50px;
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+#typing{
+
+    color:#eef8ff;
+
+    font-size:20px;
+
+    line-height:38px;
+
+    min-height:180px;
+
+}
+/*==================================================
+                FIREWORKS
+==================================================*/
+
+#fireworks{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+}
+
+#fireworks::before,
+#fireworks::after{
+
+    content:"✨";
+
+    position:absolute;
+
+    font-size:28px;
+
+    animation:firework 3s infinite;
+
+}
+
+#fireworks::before{
+
+    left:20%;
+    top:20%;
+
+}
+
+#fireworks::after{
+
+    left:75%;
+    top:35%;
+
+    animation-delay:1.5s;
+
+}
+
+@keyframes firework{
+
+0%{
+
+opacity:0;
+transform:scale(.2);
+
+}
+
+20%{
+
+opacity:1;
+transform:scale(2);
+
+}
+
+60%{
+
+opacity:1;
+transform:scale(3);
+
+}
+
+100%{
+
+opacity:0;
+transform:scale(4);
+
+}
+
+}
+
+/*==================================================
+            FLOATING HEARTS
+==================================================*/
+
+.hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+}
+
+.hearts span{
+
+    position:absolute;
+
+    bottom:-100px;
+
+    font-size:28px;
+
+    animation:heartFloat 15s linear infinite;
+
+}
+
+.hearts span:nth-child(1){
+
+left:10%;
+
+}
+
+.hearts span:nth-child(2){
+
+left:30%;
+animation-delay:3s;
+
+}
+
+.hearts span:nth-child(3){
+
+left:50%;
+animation-delay:6s;
+
+}
+
+.hearts span:nth-child(4){
+
+left:70%;
+animation-delay:9s;
+
+}
+
+.hearts span:nth-child(5){
+
+left:90%;
+animation-delay:12s;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+opacity:0;
+
+transform:translateY(0) scale(.8);
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+opacity:0;
+
+transform:translateY(-120vh) scale(1.6);
+
+}
+
+}
+
+/*==================================================
+                STARS
+==================================================*/
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+background:
+
+radial-gradient(white 1px,transparent 1px),
+
+radial-gradient(#7EC8FF 1px,transparent 1px);
+
+background-size:
+
+80px 80px,
+
+150px 150px;
+
+opacity:.4;
+
+animation:starMove 20s linear infinite;
+
+}
+
+@keyframes starMove{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-120px);
+
+}
+
+}
+
+/*==================================================
+            REPLAY BUTTON
+==================================================*/
+
+#replay{
+
+margin-top:40px;
+
+padding:16px 45px;
+
+border:none;
+
+border-radius:50px;
+
+cursor:pointer;
+
+font-size:20px;
+
+font-weight:600;
+
+color:white;
+
+background:linear-gradient(135deg,#7EC8FF,#2196F3);
+
+transition:.4s;
+
+}
+
+#replay:hover{
+
+transform:translateY(-5px) scale(1.05);
+
+box-shadow:
+
+0 0 20px #7EC8FF,
+
+0 0 40px #42A5F5;
+
+}
+
+/*==================================================
+                FOOTER
+==================================================*/
+
+footer{
+
+padding:30px;
+
+text-align:center;
+
+font-size:20px;
+font-family: 'Great Vibes',cursive;
+;
+
+color:white;
+
+letter-spacing:2px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(10px);
+
+}
+
+/*==================================================
+            PAGE FADE
+==================================================*/
+
+body{
+
+animation:pageFade 1.2s ease;
+
+}
+
+@keyframes pageFade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+/*==================================================
+            GLITTER PARTICLES
+==================================================*/
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    background-image:
+
+    radial-gradient(circle,#ffffff 1px,transparent 1px),
+    radial-gradient(circle,#7EC8FF 2px,transparent 2px),
+    radial-gradient(circle,#BFEFFF 1px,transparent 1px);
+
+    background-size:
+
+    120px 120px,
+    180px 180px,
+    250px 250px;
+
+    opacity:.45;
+
+    animation:glitterMove 25s linear infinite;
+
+}
+
+@keyframes glitterMove{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+100%{
+
+transform:translateY(-200px);
+
+}
+
+}
+
+/*==================================================
+            MOON GLOW
+==================================================*/
+
+.main::before{
+
+    content:"🌙";
+
+    position:absolute;
+
+    top:40px;
+
+    right:80px;
+
+    font-size:90px;
+
+    filter:drop-shadow(0 0 30px white);
+
+    animation:moonGlow 4s ease-in-out infinite;
+
+}
+
+@keyframes moonGlow{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.1);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+/*==================================================
+        LETTER GLOW
+==================================================*/
+
+.letter:hover{
+
+    transform:translateY(-5px);
+
+    transition:.5s;
+
+    box-shadow:
+
+    0 0 20px white,
+
+    0 0 40px #7EC8FF,
+
+    0 0 70px rgba(126,200,255,.5);
+
+}
+
+/*==================================================
+            PHOTO HOVER
+==================================================*/
+
+.photo:hover{
+
+    transform:scale(1.05);
+
+    transition:.5s;
+
+}
+
+/*==================================================
+            FOOTER GLOW
+==================================================*/
+
+footer{
+
+    box-shadow:
+
+    0 -5px 20px rgba(126,200,255,.25);
+
+}
+
+/*==================================================
+            RESPONSIVE
+==================================================*/
+
+@media(max-width:900px){
+
+.main h1{
+
+font-size:60px;
+
+}
+
+.main h2{
+
+font-size:22px;
+
+}
+
+.photo{
+
+width:250px;
+
+height:250px;
+
+}
+
+.letter{
+
+width:95%;
+
+padding:25px;
+
+}
+
+.letter h3{
+
+font-size:40px;
+
+}
+
+#typing{
+
+font-size:18px;
+
+line-height:32px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.main{
+
+padding:30px 15px;
+
+}
+
+.main h1{
+
+font-size:46px;
+
+}
+
+.main h2{
+
+font-size:18px;
+
+}
+
+.photo{
+
+width:200px;
+
+height:200px;
+
+}
+
+#replay{
+
+font-size:17px;
+
+padding:14px 28px;
+
+}
+
+footer{
+
+font-size:16px;
+
+padding:20px;
+
+}
+
+}
+
+/*==================================================
+            SCROLLBAR
+==================================================*/
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#0b2d5f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#7EC8FF;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#42A5F5;
+
+}
+/*==================================================
+            FIREWORK EXPLOSION
+==================================================*/
+
+@keyframes explode{
+
+0%{
+
+transform:scale(.2);
+
+opacity:1;
+
+}
+
+50%{
+
+transform:scale(2);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:scale(4);
+
+opacity:0;
+
+}
+}

@@ -1,0 +1,683 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Great Vibes',cursive;
+
+
+    width:100%;
+    height:100vh;
+
+    overflow:hidden;
+
+    background:linear-gradient(to bottom,#dff6ff,#bfe9ff,#ffffff);
+
+    position:relative;
+
+}
+
+/* ==========================================
+   BIRTHDAY SECTION
+========================================== */
+
+.birthday-section{
+
+    width:100%;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================================
+   GLASS CARD
+========================================== */
+
+.birthday-card{
+
+    width:750px;
+
+    max-width:90%;
+
+    padding:50px;
+
+    text-align:center;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.5);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+/* ==========================================
+   HEADINGS
+========================================== */
+
+.birthday-card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:80px;
+
+    color:#1e88e5;
+
+}
+
+.birthday-card h2{
+
+    margin-top:10px;
+
+    font-size:30px;
+
+    color:#5f82b2;
+
+    font-weight:400;
+
+}
+
+.wish{
+
+    margin-top:30px;
+
+    line-height:42px;
+
+    font-size:24px;
+
+    color:#56759d;
+
+}
+
+/* ==========================================
+   FADE ANIMATION
+========================================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================
+   FLOATING HEARTS
+========================================== */
+
+.hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+}
+
+.hearts span{
+
+    position:absolute;
+
+    bottom:-80px;
+
+    font-size:28px;
+
+    animation:heartFloat 12s linear infinite;
+
+}
+
+.hearts span:nth-child(1){left:5%;animation-delay:0s;}
+.hearts span:nth-child(2){left:18%;animation-delay:2s;}
+.hearts span:nth-child(3){left:30%;animation-delay:4s;}
+.hearts span:nth-child(4){left:45%;animation-delay:6s;}
+.hearts span:nth-child(5){left:60%;animation-delay:8s;}
+.hearts span:nth-child(6){left:75%;animation-delay:10s;}
+.hearts span:nth-child(7){left:88%;animation-delay:3s;}
+.hearts span:nth-child(8){left:95%;animation-delay:6s;}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:translateY(0) scale(.8);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) scale(1.4);
+
+opacity:0;
+
+}
+
+}
+
+/* ==========================================
+   CLOUDS
+========================================== */
+
+.cloud{
+
+    position:absolute;
+
+    background:#fff;
+
+    border-radius:100px;
+
+    opacity:.8;
+
+}
+
+.cloud::before,
+.cloud::after{
+
+    content:"";
+
+    position:absolute;
+
+    background:#fff;
+
+    border-radius:50%;
+
+}
+
+/* Cloud 1 */
+
+.cloud1{
+
+    width:180px;
+
+    height:60px;
+
+    top:80px;
+
+    left:-220px;
+
+    animation:cloudMove 35s linear infinite;
+
+}
+
+.cloud1::before{
+
+    width:70px;
+
+    height:70px;
+
+    left:20px;
+
+    top:-25px;
+
+}
+
+.cloud1::after{
+
+    width:90px;
+
+    height:90px;
+
+    right:20px;
+
+    top:-35px;
+
+}
+
+/* Cloud 2 */
+
+.cloud2{
+
+    width:220px;
+
+    height:70px;
+
+    top:230px;
+
+    left:-280px;
+
+    animation:cloudMove 45s linear infinite;
+
+}
+
+.cloud2::before{
+
+    width:80px;
+
+    height:80px;
+
+    left:25px;
+
+    top:-30px;
+
+}
+
+.cloud2::after{
+
+    width:100px;
+
+    height:100px;
+
+    right:20px;
+
+    top:-40px;
+
+}
+
+/* Cloud 3 */
+
+.cloud3{
+
+    width:170px;
+
+    height:55px;
+
+    top:420px;
+
+    left:-250px;
+
+    animation:cloudMove 55s linear infinite;
+
+}
+
+.cloud3::before{
+
+    width:65px;
+
+    height:65px;
+
+    left:15px;
+
+    top:-20px;
+
+}
+
+.cloud3::after{
+
+    width:85px;
+
+    height:85px;
+
+    right:15px;
+
+    top:-30px;
+
+}
+
+@keyframes cloudMove{
+
+from{
+
+transform:translateX(0);
+
+}
+
+to{
+
+transform:translateX(1900px);
+
+}
+
+}
+/* ==========================================
+   CAKE CONTAINER
+========================================== */
+
+.cake-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin:40px 0;
+
+}
+
+/* ==========================================
+   CAKE
+========================================== */
+
+.cake{
+
+    position:relative;
+
+    width:220px;
+
+    height:170px;
+
+}
+
+/* Bottom Layer */
+
+.cake-bottom{
+
+    width:220px;
+
+    height:70px;
+
+    background:linear-gradient(#87CEFA,#4FC3F7);
+
+    border-radius:15px;
+
+    position:absolute;
+
+    bottom:0;
+
+    box-shadow:0 8px 15px rgba(0,0,0,.2);
+
+}
+
+/* Middle Layer */
+
+.cake-middle{
+
+    width:180px;
+
+    height:55px;
+
+    background:linear-gradient(#ffffff,#E3F2FD);
+
+    border-radius:15px;
+
+    position:absolute;
+
+    left:20px;
+
+    bottom:60px;
+
+    box-shadow:0 5px 12px rgba(0,0,0,.15);
+
+}
+
+/* Top Layer */
+
+.cake-top{
+
+    width:140px;
+
+    height:45px;
+
+    background:linear-gradient(#81D4FA,#29B6F6);
+
+    border-radius:15px;
+
+    position:absolute;
+
+    left:40px;
+
+    bottom:108px;
+
+    box-shadow:0 5px 10px rgba(0,0,0,.15);
+
+}
+
+/* ==========================================
+   CANDLE
+========================================== */
+
+.candle{
+
+    position:absolute;
+
+    width:14px;
+
+    height:60px;
+
+    background:white;
+
+    left:50%;
+
+    bottom:145px;
+
+    transform:translateX(-50%);
+
+    border-radius:10px;
+
+}
+
+/* ==========================================
+   FLAME
+========================================== */
+
+.flame{
+
+    position:absolute;
+
+    width:22px;
+
+    height:32px;
+
+    background:orange;
+
+    left:50%;
+
+    top:-28px;
+
+    transform:translateX(-50%) rotate(45deg);
+
+    border-radius:50% 50% 50% 0;
+
+    box-shadow:0 0 20px orange;
+
+    animation:flame 0.7s infinite alternate;
+
+}
+
+@keyframes flame{
+
+from{
+
+transform:translateX(-50%) rotate(45deg) scale(1);
+
+box-shadow:0 0 15px orange;
+
+}
+
+to{
+
+transform:translateX(-50%) rotate(45deg) scale(1.15);
+
+box-shadow:0 0 35px yellow;
+
+}
+
+}
+
+/* ==========================================
+   SMOKE
+========================================== */
+
+.smoke{
+
+    position:absolute;
+
+    width:14px;
+
+    height:14px;
+
+    background:#d9d9d9;
+
+    border-radius:50%;
+
+    left:50%;
+
+    top:-15px;
+
+    transform:translateX(-50%);
+
+    opacity:0;
+
+}
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.buttons{
+
+    margin-top:40px;
+
+}
+
+.buttons button{
+
+    width:250px;
+
+    padding:16px;
+
+    margin:10px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    font-family:'Great Vibes',cursive;
+
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+/* Blow Button */
+
+#blowBtn{
+
+    background:#29B6F6;
+
+    color:white;
+
+}
+
+#blowBtn:hover{
+
+    background:#0288D1;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(2,136,209,.35);
+
+}
+
+/* Surprise Button */
+
+#surpriseBtn{
+
+    background:#1565C0;
+
+    color:white;
+
+    opacity:.5;
+
+    cursor:not-allowed;
+
+}
+
+#surpriseBtn.active{
+
+    opacity:1;
+
+    cursor:pointer;
+
+}
+
+#surpriseBtn.active:hover{
+
+    transform:translateY(-4px);
+
+    background:#0D47A1;
+
+    box-shadow:0 10px 20px rgba(13,71,161,.35);
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.birthday-card{
+
+    width:92%;
+
+    padding:30px;
+
+}
+
+.birthday-card h1{
+
+    font-size:60px;
+
+}
+
+.birthday-card h2{
+
+    font-size:24px;
+
+}
+
+.wish{
+
+    font-size:20px;
+
+}
+
+.buttons button{
+
+    width:100%;
+
+}
+
+}

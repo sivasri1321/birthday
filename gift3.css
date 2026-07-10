@@ -1,0 +1,961 @@
+/*==================================================
+                GOOGLE FONT
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap');
+
+/*==================================================
+                    RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    width:100%;
+    min-height:100vh;
+
+    overflow:hidden;
+
+    font-family:'Great Vibes',cursive;
+
+
+    background:linear-gradient(180deg,#d8f3ff,#9fdcff,#4f95ff,#1d3f72);
+
+    position:relative;
+
+}
+
+/*==================================================
+                MAIN SECTION
+==================================================*/
+
+.main{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    z-index:5;
+
+}
+
+.main h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:80px;
+
+    color:white;
+
+    text-shadow:
+
+    0 0 15px #7EC8FF,
+
+    0 0 35px white;
+
+}
+
+.main p{
+
+    margin-top:15px;
+
+    color:white;
+
+    font-size:22px;
+
+    letter-spacing:1px;
+
+}
+
+/*==================================================
+            FLOATING HEARTS
+==================================================*/
+
+.hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+}
+
+.hearts span{
+
+    position:absolute;
+
+    bottom:-100px;
+
+    font-size:28px;
+
+    animation:heartFloat 18s linear infinite;
+
+}
+
+.hearts span:nth-child(1){
+
+    left:8%;
+
+    animation-delay:0s;
+
+}
+
+.hearts span:nth-child(2){
+
+    left:22%;
+
+    animation-delay:3s;
+
+}
+
+.hearts span:nth-child(3){
+
+    left:38%;
+
+    animation-delay:5s;
+
+}
+
+.hearts span:nth-child(4){
+
+    left:58%;
+
+    animation-delay:7s;
+
+}
+
+.hearts span:nth-child(5){
+
+    left:76%;
+
+    animation-delay:9s;
+
+}
+
+.hearts span:nth-child(6){
+
+    left:92%;
+
+    animation-delay:11s;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:translateY(0) scale(.8);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) scale(1.5);
+
+opacity:0;
+
+}
+
+}
+
+/*==================================================
+                STARS
+==================================================*/
+
+.stars{
+
+    position:fixed;
+
+    inset:0;
+
+    background-image:
+
+    radial-gradient(white 1px,transparent 1px),
+
+    radial-gradient(#7EC8FF 1px,transparent 1px),
+
+    radial-gradient(#ffffff 2px,transparent 2px);
+
+    background-size:
+
+    80px 80px,
+
+    120px 120px,
+
+    180px 180px;
+
+    animation:starMove 20s linear infinite;
+
+    opacity:.5;
+
+}
+
+@keyframes starMove{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(-120px);
+
+}
+
+}
+/*==================================================
+                PROJECTOR
+==================================================*/
+
+.projector{
+
+    margin-top:50px;
+
+    width:300px;
+
+    height:180px;
+
+    background:linear-gradient(145deg,#ffffff,#d8ecff);
+
+    border-radius:20px;
+
+    position:relative;
+
+    box-shadow:
+
+    0 15px 35px rgba(0,0,0,.25);
+
+}
+
+/*==================================================
+                FILM REELS
+==================================================*/
+
+.reel{
+
+    position:absolute;
+
+    width:90px;
+
+    height:90px;
+
+    border-radius:50%;
+
+    background:#6fa8dc;
+
+    border:8px solid white;
+
+    animation:rotateReel 4s linear infinite;
+
+}
+
+.reel-left{
+
+    top:-35px;
+
+    left:-25px;
+
+}
+
+.reel-right{
+
+    top:-35px;
+
+    right:-25px;
+
+}
+
+.reel::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:18px;
+
+    height:18px;
+
+    background:white;
+
+    border-radius:50%;
+
+    top:12px;
+
+    left:35px;
+
+    box-shadow:
+
+    0 48px white,
+
+    -24px 24px white,
+
+    24px 24px white;
+
+}
+
+@keyframes rotateReel{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/*==================================================
+                PROJECTOR LENS
+==================================================*/
+
+.lens{
+
+    position:absolute;
+
+    right:-18px;
+
+    top:65px;
+
+    width:45px;
+
+    height:45px;
+
+    background:#2b5da8;
+
+    border-radius:50%;
+
+    border:6px solid #ffffff;
+
+    z-index:5;
+
+}
+
+/*==================================================
+            PROJECTOR LIGHT
+==================================================*/
+
+.light{
+
+    position:absolute;
+
+    right:-10px;
+
+    top:55px;
+
+    width:0;
+
+    height:0;
+
+    border-top:40px solid transparent;
+
+    border-bottom:40px solid transparent;
+
+    border-left:450px solid rgba(255,255,255,.15);
+
+    opacity:0;
+
+    transition:1s;
+
+    pointer-events:none;
+
+}
+
+.light.active{
+
+    opacity:1;
+
+}
+
+/*==================================================
+            START BUTTON
+==================================================*/
+
+#startFilm{
+
+    margin-top:45px;
+
+    padding:16px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    background:linear-gradient(135deg,#7EC8FF,#2196F3);
+
+    color:white;
+
+    font-size:20px;
+    font-family: 'Great Vibes',cursive;
+;
+
+    transition:.35s;
+
+}
+
+#startFilm:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+    0 0 20px #7EC8FF,
+
+    0 0 40px #2196F3;
+
+}
+
+/*==================================================
+            FILM CONTAINER
+==================================================*/
+
+.filmContainer{
+
+    margin-top:45px;
+
+    width:1000px;
+
+    overflow:hidden;
+
+    display:none;
+
+}
+
+/*==================================================
+            FILM STRIP
+==================================================*/
+
+.filmStrip{
+
+    display:flex;
+
+    gap:20px;
+
+    animation:filmMove 35s linear infinite;
+
+}
+
+/*==================================================
+                FILM FRAME
+==================================================*/
+
+.frame{
+
+    min-width:220px;
+
+    height:300px;
+
+    background:#111;
+
+    border:8px solid #000;
+
+    border-radius:10px;
+
+    padding:10px;
+
+    position:relative;
+
+    box-shadow:
+
+    0 10px 30px rgba(0,0,0,.35);
+
+}
+
+.frame::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:18px;
+
+    background:repeating-linear-gradient(
+
+        90deg,
+
+        white 0px,
+
+        white 12px,
+
+        transparent 12px,
+
+        transparent 22px
+
+    );
+
+}
+
+.frame::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:0;
+
+    left:0;
+
+    width:100%;
+
+    height:18px;
+
+    background:repeating-linear-gradient(
+
+        90deg,
+
+        white 0px,
+
+        white 12px,
+
+        transparent 12px,
+
+        transparent 22px
+
+    );
+
+}
+
+.frame img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    border-radius:5px;
+
+}
+
+/*==================================================
+            FILM ANIMATION
+==================================================*/
+
+@keyframes filmMove{
+
+0%{
+
+transform:translateX(100%);
+
+}
+
+100%{
+
+transform:translateX(-220%);
+
+}
+
+}
+/*==================================================
+                END MESSAGE
+==================================================*/
+
+#endMessage{
+
+    display:none;
+
+    margin-top:40px;
+
+    text-align:center;
+
+    animation:fadeUp 1s ease;
+
+}
+
+#endMessage h2{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+    color:white;
+
+    margin-bottom:30px;
+
+    text-shadow:
+
+    0 0 20px #7EC8FF,
+
+    0 0 35px white;
+
+}
+
+/*==================================================
+            NEXT GIFT BUTTON
+==================================================*/
+
+#nextGift{
+
+    padding:16px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:linear-gradient(135deg,#7EC8FF,#2196F3);
+
+    transition:.4s;
+
+}
+
+#nextGift:hover{
+
+    transform:translateY(-5px) scale(1.05);
+
+    box-shadow:
+
+    0 0 20px #7EC8FF,
+
+    0 0 45px #42A5F5;
+
+}
+
+/*==================================================
+                CLOUDS
+==================================================*/
+
+.cloud{
+
+    position:absolute;
+
+    background:rgba(255,255,255,.18);
+
+    border-radius:100px;
+
+    filter:blur(2px);
+
+    animation:cloudMove linear infinite;
+
+}
+
+.cloud::before,
+.cloud::after{
+
+    content:"";
+
+    position:absolute;
+
+    background:rgba(255,255,255,.18);
+
+    border-radius:50%;
+
+}
+
+.cloud1{
+
+    width:240px;
+
+    height:75px;
+
+    top:80px;
+
+    left:-260px;
+
+    animation-duration:45s;
+
+}
+
+.cloud1::before{
+
+    width:80px;
+
+    height:80px;
+
+    left:25px;
+
+    top:-20px;
+
+}
+
+.cloud1::after{
+
+    width:95px;
+
+    height:95px;
+
+    right:20px;
+
+    top:-30px;
+
+}
+
+.cloud2{
+
+    width:320px;
+
+    height:90px;
+
+    top:240px;
+
+    left:-350px;
+
+    animation-duration:60s;
+
+}
+
+.cloud2::before{
+
+    width:95px;
+
+    height:95px;
+
+    left:40px;
+
+    top:-25px;
+
+}
+
+.cloud2::after{
+
+    width:120px;
+
+    height:120px;
+
+    right:30px;
+
+    top:-40px;
+
+}
+
+@keyframes cloudMove{
+
+from{
+
+transform:translateX(0);
+
+}
+
+to{
+
+transform:translateX(1900px);
+
+}
+
+}
+
+/*==================================================
+            SPARKLES
+==================================================*/
+
+.sparkle{
+
+    position:fixed;
+
+    width:8px;
+
+    height:8px;
+
+    border-radius:50%;
+
+    background:white;
+
+    pointer-events:none;
+
+    box-shadow:
+
+    0 0 10px white,
+
+    0 0 20px #7EC8FF,
+
+    0 0 35px #42A5F5;
+
+    animation:sparkleFly 1.2s ease forwards;
+
+}
+
+@keyframes sparkleFly{
+
+0%{
+
+opacity:1;
+
+transform:translate(0,0) scale(.3);
+
+}
+
+100%{
+
+opacity:0;
+
+transform:translate(var(--x),var(--y)) scale(1.5);
+
+}
+
+}
+
+/*==================================================
+                FADE UP
+==================================================*/
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/*==================================================
+                RESPONSIVE
+==================================================*/
+
+@media(max-width:1000px){
+
+.main h1{
+
+font-size:55px;
+
+}
+
+.main p{
+
+font-size:18px;
+
+}
+
+.projector{
+
+transform:scale(.8);
+
+}
+
+.filmContainer{
+
+width:95%;
+
+}
+
+.frame{
+
+min-width:180px;
+
+height:240px;
+
+}
+
+#endMessage h2{
+
+font-size:40px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.projector{
+
+transform:scale(.65);
+
+}
+
+#startFilm{
+
+font-size:18px;
+
+padding:14px 28px;
+
+}
+
+.frame{
+
+min-width:150px;
+
+height:200px;
+
+}
+
+#nextGift{
+
+font-size:18px;
+
+padding:14px 30px;
+
+}
+
+}
+
+/*==================================================
+            PAGE FADE
+==================================================*/
+
+body{
+
+    animation:pageFade 1s ease;
+
+}
+
+@keyframes pageFade{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
